@@ -12,3 +12,4 @@ echo "Running script from EC2 workspace"
 echo "Hello from Jenkins + EC2 🚀"
 
 echo "Build Completed Successfully"
+testing jenkins webhook
