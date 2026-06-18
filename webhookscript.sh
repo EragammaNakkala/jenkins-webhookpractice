@@ -13,3 +13,4 @@ echo "Hello from Jenkins + EC2 🚀"
 
 echo "Build Completed Successfully"
 testing jenkins webhook
+trigger fix test
